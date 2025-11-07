@@ -1,0 +1,55 @@
+.lowPriceTitle{
+    cursor: pointer;
+    text-align: center;
+    padding-top: 1rem;
+    color: #F25041;
+}
+.divProfile{
+    background-image: url(../assets/giftAgregar.gif);
+}
+
+#profile {
+    background-color: #36b6fa;
+    margin-top: 4%;
+    margin-left: 30%;
+    margin-right: 30%;
+    padding: 4%;
+    text-align: center;
+    
+    a{
+        color: var(--amarillo);
+    }   
+    
+    div {
+        margin: 2rem auto;
+        width: fit-content;
+        img{
+            border-radius: 100%;
+        }
+    }
+    .profileContent{
+        margin: 2rem auto;
+        h4{
+            margin: 1.5rem 0;
+            color: var(--verde);
+        }
+        div{
+            width: 100%;
+            border: 3px solid var(--blanco);
+        }
+        ul{
+            text-align: left;
+        }
+        @media (min-width: 700px){
+            width: 90%;
+            display: flex;
+            div{
+                width: 100%;
+            }
+        }
+    }
+    .cerrarSesionTitle{
+        cursor: pointer;
+        color: #F25041;
+    }
+}

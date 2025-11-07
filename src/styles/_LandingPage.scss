@@ -1,0 +1,203 @@
+.divGeneral {
+    header {
+        width: 100%;
+        height: 46vh;
+        background-image: url(../assets/waveMirandoHaciaAbajo.svg);
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: space-between;
+        color: white;
+
+        .logos {
+            h2 {
+                margin-left: 15%;
+                font-size: 3rem;
+                @media (max-width: 615px) {
+                    font-size: 2rem;
+                }
+            }
+            .logo{
+                margin-left: 22%;
+                @media (max-width: 1000px) {
+                    width: 20%;
+                }
+                @media (max-width: 700px) {
+                    width: 25%;
+                }
+                @media (max-width: 615px) {
+                    width: 35%;
+                }
+            }
+        }
+        a {
+            margin-top: 12vh;
+            height: 4vh;
+            padding: 0 8px;
+            background-color: var(--amarillo);
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .btnI {
+            text-wrap-mode: nowrap;
+            height: 1.8rem;
+            margin-left: 40px;
+            margin-right: 50px;
+            color: #343434;
+            @media (max-width: 1379px) {
+                height: 3rem;
+                margin-top: 3vh;
+            }
+            
+        }
+        .btnR {
+            height: 1.8rem;
+            color: #343434;
+            @media (max-width: 1379px) {
+                margin-top: 3vh;
+            }
+        }
+    }
+    .flex {
+        display: flex;
+        .mapa {
+            margin-top: -15vh;
+            width: 50%;
+        }
+        .descripcion {
+            padding: 15vh 6%;
+            .titleLanding {
+                margin-top: -15vh;
+                text-align: center;
+                color: #F25041;
+            }
+            p {
+                margin-top: 6vh;
+            }
+        }
+        @media (max-width: 700px) {
+            flex-direction: column;
+            img{
+                margin: 2rem auto 0 auto;
+            }
+        }
+    }
+    p {
+        padding: 0 4%;
+        margin-top: 4vh;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .sect1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        h3{
+            color: #F25041;
+            margin-top: 16vh;
+        }
+        .contCards {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4%;
+            justify-content: center;
+            
+            .card {
+                border-radius: 5px;
+                box-shadow: 0px 3px 28px -6px rgba(0, 0, 0, 0.75);
+                width: 300px;
+                height: 300px;
+                align-items: center;
+                margin-top: 45px;
+                &:hover {
+                    -webkit-transform: scale(1.1);
+                    -moz-transform: scale(1.1);
+                    -ms-transform: scale(1.1);
+                    -o-transform: scale(1.1);
+                    transform: scale(1.1);
+                    box-shadow: 2px 0px 26px 1px #343434;
+                }
+                p{
+                    color: #343434;
+                }
+            }
+        }
+    }
+    .sect2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        h3 {
+            color: #F25041;
+            text-align: center;
+            margin-top: 20vh;
+        }
+        .flex{
+            p{
+                color: #343434;
+                font-size: 1rem;
+            }
+        }
+    }
+    .experiencias {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 5% 0 8% 0;
+        background-position: 0 8%;
+        div {
+            margin: 0 auto;
+            background-color: var(--testimonialsBg);
+            width: 30%;
+            padding: 1%;
+            border: 3px solid #36B6FA;
+            border-radius: 8px;
+            p{
+                font-size: 20px;
+                min-height: 10rem;
+            }
+            h4{
+                color: var(--rojo);
+            }
+            div {
+                border: none;
+                display: flex;
+                align-items: center;
+                width: 90%;
+                img {
+                    width:50px;
+                    border-radius: 100%;
+                }
+                div{
+                    border: none;
+                    display: flex;
+                    flex-direction: column;
+                    width: fit-content;
+                }
+            }
+        }
+        h4{
+            margin-left: 2rem;
+        }
+        @media (max-width:600px) {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 3rem;
+            div{
+                width: 70vw;
+            }
+        }
+    }
+    footer {
+        width: 98.8vw;
+        height: 50vh;
+        margin: 0;
+        background-image: url(../assets/wave.svg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+}

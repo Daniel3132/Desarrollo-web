@@ -1,0 +1,87 @@
+.homeTextCont {
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-image: url(../assets/waveMirandoHaciaAbajo.svg);
+    background-repeat: no-repeat;
+    h1{
+        text-align: center;
+        color: #F25041;
+        margin-top: 2%;
+        font-weight: bold;
+    }
+    div {
+        margin-left: 5%;
+        margin-right: 5%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        small{
+            width: 80%;
+            border-radius: 8px;
+            padding: 8px;
+            background-color:#d1e7f4;
+            box-shadow: -1px 1px 12px 1px rgba(0,0,0,0.75);
+            font-weight: bold;
+            color: var(--negro);
+            
+        }
+        
+        img {
+            max-width: 180px;
+            width: 25%;
+            height: 9rem;
+        @media (max-width:500px) {
+            flex-direction: column;
+            img {
+                width: 75%;
+                height: 11rem;
+            }
+        }
+    }
+    p{
+        border-radius: 8px;
+        padding: 1rem;
+        margin-top: 0;
+        margin-left: 5%;
+        margin-right: 5%;
+        background-color:#d1e7f4;
+        // border: 2px solid var(--negro);
+        box-shadow: -1px 1px 12px 1px rgba(0,0,0,0.75);
+        min-height: 10rem;
+        }
+    }
+    strong{
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+    button {
+        margin: 0 auto;
+        background-color: var(--azul);
+        width: fit-content;
+        padding: 5px;
+        &:hover{
+            background-color: #F25041;
+        }
+        a {
+            text-decoration: none;
+            color: var(--blanco);
+        }
+    }
+    .carro{
+        margin: 0 auto;
+        animation: movimiento 6s linear infinite;
+        @keyframes movimiento {
+            0% {
+                transform: translateX(100%)
+            }
+            50% {
+                transform: translateX(0px)
+            }
+            100% {
+                transform: translateX(100%)
+            }
+    }
+    }
+}

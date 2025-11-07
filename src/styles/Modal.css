@@ -1,0 +1,77 @@
+.modal {
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: none;
+    font-size: 13px;
+    
+}
+
+.modal.isOpen {
+    display: flex;
+}
+
+.modalContainer {
+    position: relative;
+    width: 55%;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: 2rem;
+    background-color: #79c3ea;
+    
+    box-shadow: 10px 10px 13px -3px rgba(0, 0, 0, 0.75);
+}
+
+@media (min-width:700px) {
+    .modalContainer {
+        width: 40%;
+    }
+}
+@media (min-width:1000px) {
+    .modalContainer {
+        width: 30%;
+    }
+}
+@media (min-width:2000px) {
+    .modalContainer {
+        width: 20%;
+    }
+}
+
+.modalClose {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 10%;
+    border-radius: 2px;
+}
+
+.title {
+    font-weight: 800;
+    margin-top: 20%;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+section {
+    border-bottom: 1px solid white;
+}
+
+.subTitle {
+    font-size: 20px;
+    text-decoration:underline ;
+}
+
+.pointer {
+    cursor: pointer;
+}
+.btnActualizarPopUp{
+    position: absolute;
+    top: 40%;
+    left: 50% ;
+    cursor: pointer;
+}
